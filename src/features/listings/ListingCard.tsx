@@ -11,7 +11,7 @@ type ListingCardProps = {
 export function ListingCard({ listing }: ListingCardProps) {
   return (
     // Toda la tarjeta es un enlace a /listings/:id
-    <Link to={`/listings/${listing.id}`} className={styles.card}>
+    <Link to={`/listings/${listing._id}`} className={styles.card}>
       {/* La "foto": un recuadro con el color de su categoría */}
       <div className={`${styles.image} ${styles[listing.category]}`}>
         {CATEGORY_LABELS[listing.category]}
